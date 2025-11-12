@@ -1,12 +1,12 @@
 # ninja log v5
-4	218	7846560636832096	BreathingApp_autogen/timestamp	e645d47b40d47b7c
-4	218	7846560636832096	BreathingApp_autogen/mocs_compilation.cpp	e645d47b40d47b7c
-4	218	7846560636832096	C:/Users/divakha/Desktop/QT/build/BreathingApp_autogen/mocs_compilation.cpp	e645d47b40d47b7c
-218	353	7846560638466652	C:/Users/divakha/Desktop/QT/build/BreathingApp_autogen/EWIEGA46WW/qrc_resources.cpp	9612f1ebd1fe389
-4	218	7846560636832096	C:/Users/divakha/Desktop/QT/build/BreathingApp_autogen/timestamp	e645d47b40d47b7c
-218	353	7846560638466652	BreathingApp_autogen/EWIEGA46WW/qrc_resources.cpp	9612f1ebd1fe389
-361	1542	7846560650273967	CMakeFiles/BreathingApp.dir/main.cpp.obj	51b1c6ec7db16db3
-353	1544	7846560650283935	CMakeFiles/BreathingApp.dir/BreathingApp_autogen/mocs_compilation.cpp.obj	77ef0a74b8bea820
-370	1598	7846560650463336	CMakeFiles/BreathingApp.dir/mainwindow.cpp.obj	3f021a97e6bcb384
-381	1647	7846560651260663	CMakeFiles/BreathingApp.dir/BreathingApp_autogen/EWIEGA46WW/qrc_resources.cpp.obj	f10663d2ef819e5d
-1647	2175	7846560656257017	BreathingApp.exe	b1de2fbca33f7f1b
+5	223	7846627547436299	BreathingApp_autogen/timestamp	e645d47b40d47b7c
+5	223	7846627547436299	BreathingApp_autogen/mocs_compilation.cpp	e645d47b40d47b7c
+5	223	7846627547436299	C:/Users/divakha/Desktop/QT/build/BreathingApp_autogen/timestamp	e645d47b40d47b7c
+5	223	7846627547436299	C:/Users/divakha/Desktop/QT/build/BreathingApp_autogen/mocs_compilation.cpp	e645d47b40d47b7c
+224	378	7846627549236271	BreathingApp_autogen/EWIEGA46WW/qrc_resources.cpp	9612f1ebd1fe389
+224	378	7846627549236271	C:/Users/divakha/Desktop/QT/build/BreathingApp_autogen/EWIEGA46WW/qrc_resources.cpp	9612f1ebd1fe389
+378	1432	7846627559788918	CMakeFiles/BreathingApp.dir/BreathingApp_autogen/mocs_compilation.cpp.obj	77ef0a74b8bea820
+387	1443	7846627559918906	CMakeFiles/BreathingApp.dir/main.cpp.obj	51b1c6ec7db16db3
+395	1490	7846627560398951	CMakeFiles/BreathingApp.dir/mainwindow.cpp.obj	3f021a97e6bcb384
+403	1618	7846627561628909	CMakeFiles/BreathingApp.dir/BreathingApp_autogen/EWIEGA46WW/qrc_resources.cpp.obj	f10663d2ef819e5d
+1618	2095	7846627566318028	BreathingApp.exe	b1de2fbca33f7f1b

@@ -109,26 +109,27 @@ BreathingApp_autogen/timestamp: \
 	C:/Users/divakha/Desktop/QT/resources.qrc \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/QAbstractAxis \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/QAbstractSeries \
+	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/QAreaSeries \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/QChart \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/QChartGlobal \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/QChartView \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/QLegend \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/QLineSeries \
+	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/QValueAxis \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/QXYSeries \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/qabstractaxis.h \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/qabstractseries.h \
+	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/qareaseries.h \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/qchart.h \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/qchartglobal.h \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/qchartview.h \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/qlegend.h \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/qlineseries.h \
+	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/qvalueaxis.h \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/qxyseries.h \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/QMargins \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/QObject \
-	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/QSharedDataPointer \
-	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/QString \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/QTimer \
-	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/QUrl \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/QVariant \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/QtGlobal \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qalgorithms.h \
@@ -143,10 +144,8 @@ BreathingApp_autogen/timestamp: \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qconfig.h \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qcontainerfwd.h \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qcontainertools_impl.h \
-	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qcontiguouscache.h \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qcoreevent.h \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qdatastream.h \
-	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qdebug.h \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qfile.h \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qfiledevice.h \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qflags.h \
@@ -158,11 +157,9 @@ BreathingApp_autogen/timestamp: \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qiterator.h \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qline.h \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qlist.h \
-	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qlocale.h \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qlogging.h \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qmap.h \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qmargins.h \
-	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qmetaobject.h \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qmetatype.h \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qmutex.h \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qnamespace.h \
@@ -192,7 +189,6 @@ BreathingApp_autogen/timestamp: \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qsysinfo.h \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qsystemdetection.h \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qtcore-config.h \
-	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qtextstream.h \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qtimer.h \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qtypeinfo.h \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qurl.h \
@@ -235,20 +231,6 @@ BreathingApp_autogen/timestamp: \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtGui/qvector2d.h \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtGui/qwindowdefs.h \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtGui/qwindowdefs_win.h \
-	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtMultimedia/QMediaPlayer \
-	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtMultimedia/qaudio.h \
-	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtMultimedia/qmediacontent.h \
-	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtMultimedia/qmediaenumdebug.h \
-	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtMultimedia/qmediaobject.h \
-	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtMultimedia/qmediaplayer.h \
-	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtMultimedia/qmediaresource.h \
-	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtMultimedia/qmultimedia.h \
-	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtMultimedia/qtmultimedia-config.h \
-	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtMultimedia/qtmultimediaglobal.h \
-	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtNetwork/qnetworkconfiguration.h \
-	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtNetwork/qnetworkrequest.h \
-	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtNetwork/qtnetwork-config.h \
-	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtNetwork/qtnetworkglobal.h \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtWidgets/QGraphicsView \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtWidgets/QGraphicsWidget \
 	C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtWidgets/QLineEdit \

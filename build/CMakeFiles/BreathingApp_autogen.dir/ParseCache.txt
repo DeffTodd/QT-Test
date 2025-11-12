@@ -4,26 +4,27 @@ C:/Users/divakha/Desktop/QT/mainwindow.h
  mdp:C:/Users/divakha/Desktop/QT/mainwindow.h
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/QAbstractAxis
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/QAbstractSeries
+ mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/QAreaSeries
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/QChart
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/QChartGlobal
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/QChartView
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/QLegend
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/QLineSeries
+ mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/QValueAxis
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/QXYSeries
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/qabstractaxis.h
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/qabstractseries.h
+ mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/qareaseries.h
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/qchart.h
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/qchartglobal.h
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/qchartview.h
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/qlegend.h
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/qlineseries.h
+ mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/qvalueaxis.h
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCharts/qxyseries.h
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/QMargins
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/QObject
- mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/QSharedDataPointer
- mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/QString
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/QTimer
- mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/QUrl
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/QVariant
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/QtGlobal
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qalgorithms.h
@@ -38,10 +39,8 @@ C:/Users/divakha/Desktop/QT/mainwindow.h
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qconfig.h
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qcontainerfwd.h
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qcontainertools_impl.h
- mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qcontiguouscache.h
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qcoreevent.h
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qdatastream.h
- mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qdebug.h
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qfile.h
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qfiledevice.h
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qflags.h
@@ -53,11 +52,9 @@ C:/Users/divakha/Desktop/QT/mainwindow.h
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qiterator.h
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qline.h
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qlist.h
- mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qlocale.h
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qlogging.h
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qmap.h
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qmargins.h
- mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qmetaobject.h
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qmetatype.h
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qmutex.h
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qnamespace.h
@@ -87,7 +84,6 @@ C:/Users/divakha/Desktop/QT/mainwindow.h
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qsysinfo.h
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qsystemdetection.h
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qtcore-config.h
- mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qtextstream.h
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qtimer.h
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qtypeinfo.h
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtCore/qurl.h
@@ -130,20 +126,6 @@ C:/Users/divakha/Desktop/QT/mainwindow.h
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtGui/qvector2d.h
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtGui/qwindowdefs.h
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtGui/qwindowdefs_win.h
- mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtMultimedia/QMediaPlayer
- mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtMultimedia/qaudio.h
- mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtMultimedia/qmediacontent.h
- mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtMultimedia/qmediaenumdebug.h
- mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtMultimedia/qmediaobject.h
- mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtMultimedia/qmediaplayer.h
- mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtMultimedia/qmediaresource.h
- mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtMultimedia/qmultimedia.h
- mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtMultimedia/qtmultimedia-config.h
- mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtMultimedia/qtmultimediaglobal.h
- mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtNetwork/qnetworkconfiguration.h
- mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtNetwork/qnetworkrequest.h
- mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtNetwork/qtnetwork-config.h
- mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtNetwork/qtnetworkglobal.h
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtWidgets/QGraphicsView
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtWidgets/QGraphicsWidget
  mdp:C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/include/QtWidgets/QLineEdit

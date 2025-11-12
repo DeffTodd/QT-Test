@@ -2,18 +2,20 @@
 #define MAINWINDOW_H
 
 #include <QMainWindow>
-#include <QLineEdit>
+#include <QtCharts/QChartView>
+#include <QtCharts/QLineSeries>
+#include <QtCharts/QAreaSeries>
+#include <QtCharts/QValueAxis>
 #include <QPushButton>
 #include <QVBoxLayout>
 #include <QTimer>
-#include <QMediaPlayer>
+#include <QLineEdit>
 
-// В Qt 5 модули QtCharts подключаются так:
-#include <QtCharts/QChartView>
-#include <QtCharts/QLineSeries>
-#include <QtCharts/QChart>
+QT_BEGIN_NAMESPACE
+namespace Ui { class MainWindow; }
+QT_END_NAMESPACE
 
-QT_CHARTS_USE_NAMESPACE  // 👈 обязательно для Qt 5!
+using namespace QtCharts;
 
 class MainWindow : public QMainWindow
 {
@@ -25,32 +27,33 @@ public:
 
 private slots:
     void updateGraph();
-    void startBreathingCycle();
-    void checkPressure();
+    void startPlot();
+    void stopPlot();
+    void setLimit();
 
 private:
-    // Элементы интерфейса
     QWidget *centralWidget;
     QVBoxLayout *layout;
-    QChartView *chartView;
-    QLineEdit *maxPressureInput;
-    QPushButton *startButton;
 
-    // График
     QChart *chart;
     QLineSeries *pressureSeries;
+    QLineSeries *limitLine;
+    QAreaSeries *areaSeries;
+    QChartView *chartView;
 
-    // Таймеры
-    QTimer *breathingTimer;
-    QTimer *checkTimer;
+    QValueAxis *axisX;
+    QValueAxis *axisY;
 
-    // Звук
-    QMediaPlayer *alarmSound;
+    QPushButton *startButton;
+    QPushButton *stopButton;
+    QPushButton *setLimitButton;
+    QLineEdit *limitInput;
 
-    // Переменные логики
-    int maxPressure;
-    int currentPressure;
-    bool isInhale;
+    QTimer *timer;
+
+    double time;
+    double limitPressure;
+    bool limitExceeded;
 };
 
 #endif // MAINWINDOW_H

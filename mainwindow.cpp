@@ -1,104 +1,153 @@
 #include "mainwindow.h"
 #include <QPainter>
-#include <QUrl>
+#include <QtMath>
+#include <QValueAxis>
+#include <QBrush>
+#include <QPen>
 
 MainWindow::MainWindow(QWidget *parent)
     : QMainWindow(parent),
-      maxPressure(100),
-      currentPressure(0),
-      isInhale(true)
+      time(0.0),
+      limitPressure(50.0),
+      limitExceeded(false)
 {
-    setWindowTitle("Наркозно-дыхательный аппарат");
+    setWindowTitle("Синусоидальное давление с ограничением");
     resize(800, 600);
 
-    // Центральный виджет и layout
+    // --- Центральный виджет и layout ---
     centralWidget = new QWidget(this);
     layout = new QVBoxLayout(centralWidget);
     setCentralWidget(centralWidget);
 
-    // --- Виджет графика ---
+    // --- График ---
     chart = new QChart();
     pressureSeries = new QLineSeries();
-    chart->addSeries(pressureSeries);
-    chart->createDefaultAxes();
-    chart->setTitle("Давление в лёгких");
+    pressureSeries->setName("Давление");
 
+    // Линия лимита
+    limitLine = new QLineSeries();
+    limitLine->setName("Порог");
+    limitLine->setColor(Qt::red);
+
+    // Область (для заливки при превышении)
+    areaSeries = new QAreaSeries(pressureSeries);
+    areaSeries->setColor(Qt::transparent);
+    areaSeries->setPen(QPen(Qt::blue, 2));
+
+    chart->addSeries(areaSeries);
+    chart->addSeries(limitLine);
+
+    axisX = new QValueAxis();
+    axisY = new QValueAxis();
+    axisX->setRange(0, 100);
+    axisY->setRange(0, 50);
+    axisX->setTitleText("Время");
+    axisY->setTitleText("Давление (мм рт. ст.)");
+
+    chart->addAxis(axisX, Qt::AlignBottom);
+    chart->addAxis(axisY, Qt::AlignLeft);
+    areaSeries->attachAxis(axisX);
+    areaSeries->attachAxis(axisY);
+    limitLine->attachAxis(axisX);
+    limitLine->attachAxis(axisY);
+
+    chart->setTitle("График давления (синус)");
     chartView = new QChartView(chart);
     chartView->setRenderHint(QPainter::Antialiasing);
     layout->addWidget(chartView);
 
-    // --- Поле ввода ---
-    maxPressureInput = new QLineEdit();
-    maxPressureInput->setPlaceholderText("Введите максимальное давление (мм рт. ст.)");
-    layout->addWidget(maxPressureInput);
+    // --- Элементы управления ---
+    QHBoxLayout *inputLayout = new QHBoxLayout();
+    limitInput = new QLineEdit();
+    limitInput->setPlaceholderText("Введите верхний предел (мм рт. ст.)");
+    setLimitButton = new QPushButton("Ввод");
+    inputLayout->addWidget(limitInput);
+    inputLayout->addWidget(setLimitButton);
+    layout->addLayout(inputLayout);
 
-    // --- Кнопка ---
-    startButton = new QPushButton("Запустить");
-    layout->addWidget(startButton);
+    startButton = new QPushButton("Запуск");
+    stopButton = new QPushButton("Стоп");
+    stopButton->setEnabled(false);
 
-    // --- Таймеры ---
-    breathingTimer = new QTimer(this);
-    breathingTimer->setInterval(100);  // обновление графика
+    QHBoxLayout *butn_layout = new QHBoxLayout();
+    butn_layout->addWidget(startButton);
+    butn_layout->addWidget(stopButton);
+    layout->addLayout(butn_layout);
 
-    checkTimer = new QTimer(this);
-    checkTimer->setInterval(10000); // проверка давления
+    // --- Таймер ---
+    timer = new QTimer(this);
+    timer->setInterval(50);
 
-    connect(breathingTimer, &QTimer::timeout, this, &MainWindow::updateGraph);
-    connect(checkTimer, &QTimer::timeout, this, &MainWindow::checkPressure);
-    connect(startButton, &QPushButton::clicked, this, &MainWindow::startBreathingCycle);
+    connect(timer, &QTimer::timeout, this, &MainWindow::updateGraph);
+    connect(startButton, &QPushButton::clicked, this, &MainWindow::startPlot);
+    connect(stopButton, &QPushButton::clicked, this, &MainWindow::stopPlot);
+    connect(setLimitButton, &QPushButton::clicked, this, &MainWindow::setLimit);
 
-    // --- Звук ---
-    alarmSound = new QMediaPlayer(this);
-    alarmSound->setMedia(QUrl("qrc:/alarm.wav"));
+    // Отрисовать пороговую линию
+    limitLine->append(0, limitPressure);
+    limitLine->append(100, limitPressure);
 }
 
-MainWindow::~MainWindow()
+MainWindow::~MainWindow() {}
+
+void MainWindow::setLimit()
 {
+    bool ok = false;
+    double val = limitInput->text().toDouble(&ok);
+    if (ok && val > 0) {
+        limitPressure = val;
+        limitLine->clear();
+        limitLine->append(axisX->min(), limitPressure);
+        limitLine->append(axisX->max(), limitPressure);
+
+        if (limitPressure > axisY->max()) {
+            axisY->setRange(0, limitPressure + 10);
+        }
+    }
+}
+
+void MainWindow::startPlot()
+{
+    if (limitExceeded) {
+        // сброс заливки, если был превышен порог
+        areaSeries->setColor(Qt::transparent);
+        limitExceeded = false;
+    }
+
+    startButton->setEnabled(false);
+    stopButton->setEnabled(true);
+
+    timer->start();
+}
+
+void MainWindow::stopPlot()
+{
+    timer->stop();
+    startButton->setEnabled(true);
+    stopButton->setEnabled(false);
 }
 
 void MainWindow::updateGraph()
 {
-    if (isInhale) {
-        currentPressure++;
-    } else {
-        currentPressure--;
+    double value = 25.0 + 25.0 * qSin(time * 0.1);
+    pressureSeries->append(time, value);
+
+    // Двигаем окно графика
+    if (time > 100)
+        axisX->setRange(time - 100, time);
+
+    // Обновляем линию лимита
+    limitLine->replace(0, QPointF(axisX->min(), limitPressure));
+    limitLine->replace(1, QPointF(axisX->max(), limitPressure));
+
+    // Проверяем превышение
+    if (value >= limitPressure && !limitExceeded) {
+        limitExceeded = true;
+        timer->stop();
+        areaSeries->setColor(QColor(255, 0, 0, 100)); // полупрозрачный красный
+        startButton->setEnabled(true);
+        stopButton->setEnabled(false);
     }
 
-    // Цикл дыхания
-    if (currentPressure >= maxPressure) {
-        isInhale = false;
-    } else if (currentPressure <= 0) {
-        isInhale = true;
-    }
-
-    // Добавляем точку на график
-    pressureSeries->append(pressureSeries->count(), currentPressure);
-
-    // Масштаб по Y
-    chart->axisY()->setRange(0, maxPressure);
-}
-
-void MainWindow::startBreathingCycle()
-{
-    bool ok = false;
-    int val = maxPressureInput->text().toInt(&ok);
-    if (ok && val > 0) {
-        maxPressure = val;
-    } else {
-        maxPressure = 100;
-    }
-
-    currentPressure = 0;
-    pressureSeries->clear();
-    isInhale = true;
-
-    breathingTimer->start();
-    checkTimer->start();
-}
-
-void MainWindow::checkPressure()
-{
-    if (currentPressure >= maxPressure) {
-        alarmSound->play();
-    }
+    time += 1.0;
 }
