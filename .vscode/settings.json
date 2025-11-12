@@ -1,0 +1,18 @@
+{
+    "files.associations": {
+        "qmainwindow": "cpp",
+        "qmediaplayer": "cpp",
+        "qtimerevent": "cpp",
+        "qlineedit": "cpp",
+        "atomic": "cpp",
+        "list": "cpp",
+        "vector": "cpp",
+        "xhash": "cpp",
+        "xtree": "cpp",
+        "forward_list": "cpp",
+        "ios": "cpp",
+        "system_error": "cpp",
+        "xiosbase": "cpp",
+        "xstring": "cpp"
+    }
+}

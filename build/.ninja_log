@@ -1,0 +1,12 @@
+# ninja log v5
+4	218	7846560636832096	BreathingApp_autogen/timestamp	e645d47b40d47b7c
+4	218	7846560636832096	BreathingApp_autogen/mocs_compilation.cpp	e645d47b40d47b7c
+4	218	7846560636832096	C:/Users/divakha/Desktop/QT/build/BreathingApp_autogen/mocs_compilation.cpp	e645d47b40d47b7c
+218	353	7846560638466652	C:/Users/divakha/Desktop/QT/build/BreathingApp_autogen/EWIEGA46WW/qrc_resources.cpp	9612f1ebd1fe389
+4	218	7846560636832096	C:/Users/divakha/Desktop/QT/build/BreathingApp_autogen/timestamp	e645d47b40d47b7c
+218	353	7846560638466652	BreathingApp_autogen/EWIEGA46WW/qrc_resources.cpp	9612f1ebd1fe389
+361	1542	7846560650273967	CMakeFiles/BreathingApp.dir/main.cpp.obj	51b1c6ec7db16db3
+353	1544	7846560650283935	CMakeFiles/BreathingApp.dir/BreathingApp_autogen/mocs_compilation.cpp.obj	77ef0a74b8bea820
+370	1598	7846560650463336	CMakeFiles/BreathingApp.dir/mainwindow.cpp.obj	3f021a97e6bcb384
+381	1647	7846560651260663	CMakeFiles/BreathingApp.dir/BreathingApp_autogen/EWIEGA46WW/qrc_resources.cpp.obj	f10663d2ef819e5d
+1647	2175	7846560656257017	BreathingApp.exe	b1de2fbca33f7f1b

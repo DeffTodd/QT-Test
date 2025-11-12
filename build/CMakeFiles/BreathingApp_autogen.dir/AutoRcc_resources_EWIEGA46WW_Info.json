@@ -1,0 +1,20 @@
+{
+	"BUILD_DIR" : "C:/Users/divakha/Desktop/QT/build/BreathingApp_autogen",
+	"CMAKE_BINARY_DIR" : "C:/Users/divakha/Desktop/QT/build",
+	"CMAKE_CURRENT_BINARY_DIR" : "C:/Users/divakha/Desktop/QT/build",
+	"CMAKE_CURRENT_SOURCE_DIR" : "C:/Users/divakha/Desktop/QT",
+	"CMAKE_SOURCE_DIR" : "C:/Users/divakha/Desktop/QT",
+	"GENERATOR" : "Ninja",
+	"INCLUDE_DIR" : "C:/Users/divakha/Desktop/QT/build/BreathingApp_autogen/include",
+	"INPUTS" : [ "C:/Users/divakha/Desktop/QT/resources/alarm.mp3" ],
+	"LOCK_FILE" : "C:/Users/divakha/Desktop/QT/build/CMakeFiles/BreathingApp_autogen.dir/AutoRcc_resources_EWIEGA46WW_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "-name", "resources" ],
+	"OUTPUT_CHECKSUM" : "EWIEGA46WW",
+	"OUTPUT_NAME" : "qrc_resources.cpp",
+	"RCC_EXECUTABLE" : "C:/Users/divakha/Downloads/Qt5.15.14-Windows-x86-VS2019-16.11.37/bin/rcc.exe",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "C:/Users/divakha/Desktop/QT/build/CMakeFiles/BreathingApp_autogen.dir/AutoRcc_resources_EWIEGA46WW_Used.txt",
+	"SOURCE" : "C:/Users/divakha/Desktop/QT/resources.qrc",
+	"VERBOSITY" : 0
+}
