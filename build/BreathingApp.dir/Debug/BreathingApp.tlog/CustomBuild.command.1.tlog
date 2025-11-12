@@ -1,0 +1,24 @@
+^C:\USERS\DOXLI\DESKTOP\QT\BUILD\CMAKEFILES\FAF55EC78320BCF95EC1C3B8337B8AA0\QRC_RESOURCES.CPP.RULE
+setlocal
+cd C:\Users\doxli\Desktop\QT\build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_autorcc C:/Users/doxli/Desktop/QT/build/CMakeFiles/BreathingApp_autogen.dir/AutoRcc_resources_EWIEGA46WW_Info.json Debug
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\DOXLI\DESKTOP\QT\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/doxli/Desktop/QT -BC:/Users/doxli/Desktop/QT/build --check-stamp-file C:/Users/doxli/Desktop/QT/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

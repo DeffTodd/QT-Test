@@ -10,6 +10,9 @@
 #include <QVBoxLayout>
 #include <QTimer>
 #include <QLineEdit>
+#include <QMouseEvent>
+#include <QPoint>
+
 
 QT_BEGIN_NAMESPACE
 namespace Ui { class MainWindow; }
@@ -31,9 +34,16 @@ private slots:
     void stopPlot();
     void setLimit();
 
+protected:
+    void mousePressEvent(QMouseEvent *event) override;
+    void mouseMoveEvent(QMouseEvent *event) override;
+    
 private:
     QWidget *centralWidget;
     QVBoxLayout *layout;
+
+    QPushButton *exitButton;
+    QPoint dragPosition;
 
     QChart *chart;
     QLineSeries *pressureSeries;
@@ -50,6 +60,9 @@ private:
     QLineEdit *limitInput;
 
     QTimer *timer;
+
+    double lastLabelUpdate = 0.0; // время последнего обновления подписи оси X
+    double labelUpdateInterval = 100.0; // обновляем подписи каждые 5 секунд
 
     double time;
     double limitPressure;

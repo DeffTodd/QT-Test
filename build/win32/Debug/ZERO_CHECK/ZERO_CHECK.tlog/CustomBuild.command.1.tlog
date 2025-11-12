@@ -1,0 +1,10 @@
+^C:\USERS\DOXLI\DESKTOP\QT\BUILD\CMAKEFILES\5847B89FD15375F32908161518C7E63B\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/doxli/Desktop/QT -BC:/Users/doxli/Desktop/QT/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/doxli/Desktop/QT/build/BreathingApp.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

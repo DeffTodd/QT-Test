@@ -1,0 +1,10 @@
+^C:\USERS\DOXLI\DESKTOP\QT\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/doxli/Desktop/QT -BC:/Users/doxli/Desktop/QT/build --check-stamp-file C:/Users/doxli/Desktop/QT/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

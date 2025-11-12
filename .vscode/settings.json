@@ -13,6 +13,11 @@
         "ios": "cpp",
         "system_error": "cpp",
         "xiosbase": "cpp",
-        "xstring": "cpp"
+        "xstring": "cpp",
+        "qvboxlayout": "cpp",
+        "qpushbutton": "cpp",
+        "algorithm": "cpp",
+        "chrono": "cpp",
+        "limits": "cpp"
     }
 }
